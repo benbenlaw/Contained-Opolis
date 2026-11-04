@@ -1,6 +1,6 @@
 #If true, a Wireless Transmitter holding an Infinity Card or Dimension Card
 #keeps its chunk loaded even when no players are nearby.
-chunkLoadingEnabled = true
+chunkLoadingEnabled = false
 
 [infinityCard]
 	#The energy the Infinity Card uses per tick

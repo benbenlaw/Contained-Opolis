@@ -9,6 +9,13 @@ Contained
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+# Contained Opolis 6.6
+
+### Maintainer: Szszabi
+
+### Changes
+- Updated Woot Revived to fix fluid not showing correctly in JEI
+
 # Contained Opolis 6.5
 
 ### Maintainer: Szszabi

@@ -10,4 +10,4 @@
 	infinityCardDrain = 250
 	#If true, inserting a Dimension Card or Infinity Card into a Wireless Access Point
 	#will keep the chunk loaded even when no players are nearby.
-	chunkLoadingEnabled = true
+	chunkLoadingEnabled = false
