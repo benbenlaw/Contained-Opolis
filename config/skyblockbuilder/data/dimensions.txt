@@ -1,9 +1,9 @@
 minecraft:overworld
-contained:crystalore
-minecraft:the_end
-minecraft:the_nether
-contained:fractoria
 contained:cindrath
 woot_revived:drop_simulator
+contained:crystalore
+minecraft:the_end
+contained:fractoria
 contained:space
+minecraft:the_nether
 ae2:spatial_storage

@@ -1,0 +1,15 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"colors:light_gray_bamboo_planks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:iron_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:stick"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:iron_block"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:crafting_table"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"casting:black_bricks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":{"registryName":"contained:casting/mysterious_alloy","ingredient":{"ingredient":{"id":"contained:mysterious_alloy"},"type":"fluid_stack"},"ingredient_role":"OUTPUT"},"recipeType":"casting:mixing","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"casting:molten_stone"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"justdirethings:eclipsealloy_helmet-templateupgrade","recipeType":"minecraft:smithing","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"justdirethings:celestigem_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"justdirethings:celestigem_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"justdirethings:celestigem_pickaxe","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

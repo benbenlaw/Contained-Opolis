@@ -9,6 +9,14 @@ Contained
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+# Contained Opolis 6.7
+
+### Maintainer: Szszabi
+
+### Changes
+- Updated Casting to fix Oritech invisible Machine Core bug and to fix Just Dire Things Drop Teleport upgrade not working with Fortune or Silk Touch tools
+- Added Certain Questing Additions and made a custom FTB Quests background 
+
 # Contained Opolis 6.6
 
 ### Maintainer: Szszabi

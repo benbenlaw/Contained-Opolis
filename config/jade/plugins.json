@@ -121,9 +121,11 @@
     "crafting_monitor": true,
     "part_name": true
   },
-  "tesseract": {
-    "tesseract": true,
-    "remove_default": true
+  "jadeaddons": {
+    "equipment_requirement": ""
+  },
+  "jadeaddons.lootr": {
+    "info": true
   },
   "mysticalagradditions": {
     "infused_farmland": true
