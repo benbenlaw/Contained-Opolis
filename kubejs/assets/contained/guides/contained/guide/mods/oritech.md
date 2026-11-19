@@ -6,6 +6,25 @@ navigation:
   parent: index.md
 item_ids:
   - oritech:deep_drill_block
+  - contained:mysterious_orange_asteroid
+  - contained:mysterious_light_gray_asteroid
+  - contained:mysterious_yellow_asteroid
+  - contained:mysterious_red_asteroid
+  - contained:mysterious_blue_asteroid
+  - contained:mysterious_gray_asteroid
+  - contained:mysterious_white_asteroid
+  - contained:mysterious_black_asteroid
+  - contained:mysterious_purple_asteroid
+  - contained:mysterious_cyan_asteroid
+  - contained:mysterious_light_blue_asteroid
+  - contained:mysterious_green_asteroid
+  - contained:mysterious_brown_asteroid
+  - contained:mysterious_lime_asteroid
+  - contained:mysterious_pink_asteroid
+  - contained:mysterious_magenta_asteroid
+  - contained:cindrath_core_deposit
+  - contained:crystalline_deposit
+  - contained:ancient_ashes_deposit
 ---
 
 # Mysterious Block Extractor

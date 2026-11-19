@@ -9,6 +9,20 @@ Contained
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+# Contained Opolis 6.9 or when it happens
+
+### Maintainer: Szszabi
+
+### Changes
+- Removed Oritech from the FTB Ultimine Blacklist because FTB Ultimine fixed the bug where drops would be voided server-wide until a restart
+
+# Contained Opolis 6.8
+
+### Maintainer: Szszabi
+
+### Changes
+- Updated Casting to fix a dupe bug when breaking certain blocks
+
 # Contained Opolis 6.7
 
 ### Maintainer: Szszabi

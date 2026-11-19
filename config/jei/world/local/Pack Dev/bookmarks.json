@@ -11,5 +11,11 @@
   {"recipe":"justdirethings:eclipsealloy_helmet-templateupgrade","recipeType":"minecraft:smithing","bookmarkType":"RECIPE"},
   {"ingredient":{"id":"justdirethings:celestigem_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"justdirethings:celestigem_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"recipe":"justdirethings:celestigem_pickaxe","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+  {"recipe":"justdirethings:celestigem_pickaxe","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"woot_revived:prism"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"woot_revived:factory_base"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"woot_revived:stygian_anvil"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"casting:molten_gold"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"casting:equipment_modifier"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"justdirethings:eclipsealloy_chestplate","components":"{\"minecraft:damage\":300}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
