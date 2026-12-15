@@ -2,3 +2,12 @@
 #Each registered type is scanned in full whenever a page uses <RecipeFor>, so a large pack pays for this on every page open.
 #Read once when the first guide page opens; a change takes effect after a game restart.
 generic_fallback_for_unknown_types = false
+#When JEI is installed, draw each recipe JEI shows with JEI's own layout instead of this mod's compact box.
+#Takes effect after a game restart, since GuideMe keeps compiled pages until then.
+jei_drawings = true
+#Size of a JEI drawing on the guide page, where 1.0 is the size JEI draws it at.
+#A recipe type can carry its own size, and a <Recipe scale="..."> tag overrides both.
+#Takes effect after a game restart, since GuideMe keeps compiled pages until then.
+# Default: 0.75
+# Range: 0.25 ~ 1.0
+jei_scale = 0.75

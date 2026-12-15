@@ -1,5 +1,9 @@
 [
   {"version":1},
+  {"ingredient":{"id":"nep:miniaturization_controller"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mysticalagriculture:awakening_altar"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"nep:particle_collision_matrix"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"contained:mysterious_light_gray_asteroid"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"enderstorage:ender_tank","components":"{\"enderstorage:frequency\":{left:\"white\",middle:\"white\",right:\"white\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"justdirethings:eclipsealloy_chestplate","components":"{\"casting:equipment_experience\":0,\"casting:equipment_level\":1,\"casting:magnet\":3,\"justdirethings:forge_energy\":500000}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"casting:magnet"},"type":"item_stack","bookmarkType":"INGREDIENT"},

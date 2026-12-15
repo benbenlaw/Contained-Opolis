@@ -847,6 +847,116 @@
 			# Range: 0 ~ 128
 			meNetworkChannels = 7
 
+	#PneumaticCraft: Repressurized integration.
+	[modules.pneumaticcraft]
+		#Master override for PneumaticCraft integration.
+		#When disabled, every PneumaticCraft module below is disabled regardless of its own toggle.
+		allow_pneumaticcraft_module = false
+		#Thermopneumatic Processing Module: Encodes Thermopneumatic Processing Plant recipes as patterns, and lets a pattern provider push them into the plant.
+		#The plant only takes a pattern while its tank and slot hold nothing that would start a different recipe. It still needs its own pressure and heat.
+		thermoPlant = true
+		#Fluid Mixing Module: Encodes Fluid Mixer recipes as patterns, and lets a pattern provider push them into the mixer with each fluid going to its own tank.
+		fluidMixer = true
+		#Refining Module: Encodes Refinery recipes as patterns, and lets a pattern provider push them into a Refinery Controller.
+		#The Refinery only takes a pattern when its stack of Refinery Outputs is the height the recipe needs.
+		refinery = true
+		#Assembly Controllers take Assembly Line Patterns straight from a Pattern Provider. Each push puts one craft's input on the Assembly Platform.
+		#A Controller only takes patterns for its installed program, one craft at a time, and the export IO Unit drops the result into the inventory beside it.
+		assemblyLine = true
+
+		#PneumaticCraft Controllers:
+		[modules.pneumaticcraft.controllers]
+			#The Pressure Chamber Controller runs Pressure Chamber recipes on a real Pressure Chamber: it feeds a whole recipe through the chamber's import Interface, then takes the result back through its export Interface.
+			#It links to the chamber's Valve with the Linker.
+			pressureChamber = true
+			#The Amadron Controller places Amadron orders from patterns: a drone collects the payment from the Controller and delivers the goods back into it.
+			amadron = true
+			#Treats each Controller as a requester, allowing it to auto-pull, auto-craft, and auto-request a set of recipe ingredients from the ME network when a craft it owes is left without materials.
+			#When disabled, a Controller left short of materials stalls until you restock it by hand.
+			autoRequest = true
+			#Maximum distance, in blocks, that a linked Pressure Chamber Valve or Assembly Controller may sit from its Controller.
+			# Default: 64
+			# Range: 1 ~ 256
+			linkRange = 64
+			#Energy a Controller draws from its ME network while a craft is running, in AE per tick.
+			# Default: 20
+			# Range: 0 ~ 1000000
+			meNetworkDrain = 20
+			#Energy a Controller draws from its ME network while idle, in AE per tick. This standing cost is read once when the Controller joins a network, so changing it needs a world reload.
+			# Default: 5
+			# Range: 0 ~ 1000000
+			idleMeNetworkDrain = 5
+			#Channels each Controller takes up on its ME network. Any value above 8 has to pass through dense cables.
+			#This is read once when the Controller joins a network, so changing it needs a world reload. Set to 0 for a Controller that takes up no channels at all.
+			# Default: 1
+			# Range: 0 ~ 128
+			meNetworkChannels = 1
+
+		#PneumaticCraft Matrices:
+		[modules.pneumaticcraft.matrices]
+			#The Pressure Matrix runs Pressure Chamber, Fluid Mixer and Thermopneumatic Processing Plant recipes and PCB etching inside a single block, with no chamber, mixer, plant, UV Light Box or Etching Tank to build.
+			pressureMatrix = true
+			#Treats each Matrix as a requester, allowing it to auto-pull, auto-craft, and auto-request a set of recipe ingredients from the ME network when a craft it owes is left without materials.
+			#When disabled, a Matrix left short of materials stalls until you restock it by hand.
+			autoRequest = true
+			#Ticks a Pressure Chamber craft takes in a Matrix, and a Thermopneumatic or etching one when its heat setting is off. 20 ticks is one second.
+			#A craft only moves forward on ticks when a neighbouring air handler has the pressure it needs.
+			# Default: 20
+			# Range: 1 ~ 24000
+			craftTicks = 20
+			#Air every Matrix craft uses, as a percentage of the amounts below.
+			#0 makes crafts free, but the neighbouring air handler still needs the recipe's pressure.
+			# Default: 100
+			# Range: 0 ~ 10000
+			airCostPercent = 100
+			#Air a Pressure Chamber recipe uses in the Pressure Matrix, in mL per bar of the recipe's pressure.
+			#Fluid Mixer recipes use what a real Fluid Mixer would at the recipe's pressure.
+			# Default: 1000
+			# Range: 0 ~ 1000000
+			chamberAirPerBar = 1000
+			#Air one board uses when the Pressure Matrix etches it, in mL. Etching needs at least 1 bar beside the Matrix, as a UV Light Box does.
+			# Default: 2000
+			# Range: 0 ~ 1000000
+			pcbAir = 2000
+			#UV exposure the Pressure Matrix gives each board before etching it, in percent.
+			#PneumaticCraft's own rule decides each board: one exposed to N percent comes out whole N + 1 times in 100, so at 100 no board fails.
+			#A failed board goes to the ME network and the Matrix pulls a fresh set of ingredients for another try.
+			# Default: 90
+			# Range: 1 ~ 100
+			uvExposure = 90
+			#Size of each of a Matrix's fluid tanks, in mB.
+			# Default: 16000
+			# Range: 1000 ~ 1000000
+			tankCapacity = 16000
+			#Energy a Matrix draws from its ME network while crafting, in AE per tick. Progress stops whenever the network cannot supply this much power.
+			# Default: 500
+			# Range: 0 ~ 1000000
+			meNetworkDrain = 500
+			#Energy a Matrix draws from its ME network while idle, in AE per tick. This standing cost is read once when the Matrix joins a network, so changing it needs a world reload.
+			# Default: 10
+			# Range: 0 ~ 1000000
+			idleMeNetworkDrain = 10
+			#Channels each Matrix takes up on its ME network. Any value above 8 has to pass through dense cables.
+			#This is read once when the Matrix joins a network, so changing it needs a world reload. Set to 0 for a Matrix that takes up no channels at all.
+			# Default: 15
+			# Range: 0 ~ 128
+			meNetworkChannels = 15
+			#Boards a Matrix etches at the same time. Each leaves as soon as it is done.
+			# Default: 25
+			# Range: 1 ~ 64
+			etchingSlots = 25
+			#Makes etching follow the Matrix's temperature as an Etching Tank does: about 2.5 minutes a board when cold, 30 seconds when hot, and etching cools the Matrix.
+			#When disabled, every board takes the craft ticks setting, whatever the temperature.
+			etchingUsesHeat = true
+			#Lets the Pressure Matrix run Thermopneumatic Processing Plant recipes, and take Thermopneumatic Patterns.
+			thermoPlant = true
+			#Makes Thermopneumatic recipes in a Matrix need their temperature range, run faster above its minimum, use heat and take air as the real plant does.
+			#When disabled, they ignore temperature and take the craft ticks setting like a Pressure Chamber craft.
+			thermoPlantUsesHeat = true
+			#Makes a Fluid Mixer craft in a Matrix take the recipe's own processing time.
+			#When disabled, it takes the craft ticks setting.
+			mixerRecipeTime = true
+
 #Pattern Provider behaviour.
 [provider]
 	#Ticks an Import Card keeps collecting a result the network has stopped waiting for. This is what returns items already sent to a machine when a job is cancelled partway through.
@@ -957,3 +1067,5 @@
 		oritech = true
 		#Whether occultism patterns need their Encoding Module.
 		occultism = true
+		#Whether pneumaticcraft patterns need their Encoding Module.
+		pneumaticcraft = true

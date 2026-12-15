@@ -355,7 +355,7 @@
 	quest.2698C59059989C2D.quest_desc: [
 		"All of these materials come from &lMysterious Asteroids&r"
 		""
-		"You can press &lG&r on it to see it in a larger view"
+		"[\"\", {\"text\": \"You can press \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"G\", \"color\": \"white\", \"bold\": true, \"italic\": true}, {\"text\": \" on it to see it in a larger view, or \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"click here\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,contained:guide,contained:mods/compactcrafting.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" to open the guide page.\", \"color\": \"gray\", \"italic\": true}]"
 	]
 	quest.26A46551E03101A0.quest_desc: ["Requires 8 of these"]
 	quest.26A633AE03DAD6A8.quest_desc: [
@@ -367,7 +367,11 @@
 	quest.26B50B889463613E.quest_desc: ["Broken down block"]
 	quest.26CFF763D624325F.quest_desc: ["When in the &lUpgrade Slot&r allows for &lNetherite Shards&r to be dropped"]
 	quest.26D9C302307DE18F.quest_desc: ["Finally, light it with the &b&lOverworld Crystal&r&r"]
-	quest.26D9EABC11BE1DA7.quest_desc: ["One block version of the Particle Accelerator"]
+	quest.26D9EABC11BE1DA7.quest_desc: [
+		"One block that replaces the whole Particle Accelerator. No ring, no motors, no particles in flight: the Matrix runs collision recipes on FE alone and hands the finished items back to the network, but it does need 15 channels to work."
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Particle Collision Matrix\", \"color\": \"dark_aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,ae2:guide,nep:nep/oritech/particle-collision-matrix.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.26F5F9F62862B535.quest_desc: ["From the &lPulverizer&r"]
 	quest.279B37E39C0408C9.quest_desc: [
 		"Increases the energy buffer of any energy block by 2,000,000 RF. It also boosts throughput by 2,000 RF/t."
@@ -422,9 +426,11 @@
 	quest.2BAD90CF6C0BA15B.quest_desc: [
 		"This can be used to collect deposits found around &l&6Cindrath,&r &l&#6075ffCrystalore&r and &l&7Fractoria&r"
 		""
-		"The drill can also be used to harvest &lMysterious Blocks&r for example &lOrange Mysterious Asteroid Block&r will get &lCopper Dust&r for the rest of the list you can press &lG&r on the &lMysterious Block Extractor&r"
+		"The drill can also be used to harvest &lMysterious Blocks&r, for example &lOrange Mysterious Asteroid Block&r will get &lCopper Dust&r"
 		""
-		"If you change the block under it you need to right click on it for it to register it"
+		"If you change the block under it, you need to right click on it for it to register it"
+		""
+		"[\"\", {\"text\": \"For the rest of the list, press \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"G\", \"color\": \"white\", \"bold\": true, \"italic\": true}, {\"text\": \" on the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Mysterious Block Extractor\", \"color\": \"gold\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,contained:guide,contained:mods/oritech.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" or click it here.\", \"color\": \"gray\", \"italic\": true}]"
 	]
 	quest.2BB9AA84C80520E9.quest_desc: ["Can be used to dry items and blocks"]
 	quest.2BD3113E010CC0D2.quest_desc: [
@@ -489,11 +495,11 @@
 	quest.317CF33AF442AB1F.quest_desc: ["The &lInventory Proxy Addon&r allows you to better control the items that go into an Inventory"]
 	quest.31820E06D5E6D188.quest_desc: ["Smelted &lDust&r"]
 	quest.3182D266BB928C66.quest_desc: [
-		"Look a Draconic Evolution Fusion recipe up in JEI, open a ME Pattern Encoding Terminal, and click the + on the recipe: the blank pattern comes back as a &l&6Fusion Crafting Pattern&r"
+		"Look a Draconic Evolution Fusion recipe up in JEI, open a ME Pattern Encoding Terminal, and click the &a+&r on the recipe: the blank pattern comes back as a &l&6Fusion Crafting Pattern&r"
 		""
 		"Add an Import Card to the Pattern Provider so the finished item comes back out of the Core into the network"
 		""
-		"For more information you can press G on a &l&6Fusion Crafting Pattern&r"
+		"[\"\", {\"text\": \"For more information about \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Fusion Crafting\", \"color\": \"gold\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,ae2:guide,nep:nep/draconicevolution/fusion-crafting.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
 	]
 	quest.3182D266BB928C66.title: "Fusion Crafting Patterns"
 	quest.3189506A0D1DD5BD.quest_desc: ["Stores RF, Red side is output and green is input"]
@@ -571,7 +577,7 @@
 	quest.3C804ADDF2934D5B.quest_desc: [
 		"All of these materials come from &lMysterious Asteroids&r"
 		""
-		"You can press &lG&r on it to see it in a larger view"
+		"[\"\", {\"text\": \"You can press \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"G\", \"color\": \"white\", \"bold\": true, \"italic\": true}, {\"text\": \" on it to see it in a larger view, or \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"click here\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,contained:guide,contained:mods/compactcrafting.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" to open the guide page.\", \"color\": \"gray\", \"italic\": true}]"
 	]
 	quest.3D0AE07C0F5EE0B3.quest_desc: ["Made in the &lFoundry&r"]
 	quest.3D66D8DC69F64E58.quest_desc: ["Made on the &lInfusion Altar&r"]
@@ -727,7 +733,11 @@
 	quest.4DA4D2A00FD1F26D.quest_subtitle: "Decorative"
 	quest.4DA5532BADF76ABE.quest_desc: ["Made on the &5&lStygian Anvil&r"]
 	quest.4DBD0494A9A9E11B.quest_desc: ["Processed &lCrystalline&r"]
-	quest.4E0E0AB3FF3C7AE5.quest_desc: ["One block that runs a whole fusion crafting process. No Crafting Core, no Injectors, no alignment: the Matrix stages the ingredients itself, charges on raw energy, and hands the finished item back to the network, but it does need 15 channels to work."]
+	quest.4E0E0AB3FF3C7AE5.quest_desc: [
+		"One block that runs a whole fusion crafting process. No Crafting Core, no Injectors, no alignment: the Matrix stages the ingredients itself, charges on raw energy, and hands the finished item back to the network, but it does need 15 channels to work."
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Injector Fusion Matrix\", \"color\": \"gold\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,ae2:guide,nep:nep/draconicevolution/fusion-matrix.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
+	]
 	quest.4E0E3C705BD5410A.quest_desc: ["&lHappy Ghasts&r can be summoned using the &lSummoning Block&r. When equiped with a &lHarness&r can be controlled and used to fly around in &lSpace&r"]
 	quest.4E2B4445927F9A61.quest_desc: ["Requires 4 of these"]
 	quest.4E5B532B58CD9523.quest_desc: ["Smelted &lDust&r"]
@@ -778,7 +788,7 @@
 	quest.53D013B95FE46954.quest_desc: ["A powerful device "]
 	quest.54228701CF1D533A.quest_desc: ["There are various upgrades that can be used to improve the multiblock"]
 	quest.5425AB8DBBFFF7EE.quest_desc: ["Turns moltens into solids"]
-	quest.544923259D3E812A.quest_desc: ["I have a &l\"Key\"&r but no lock, maybe its hidden in the wall somewhere?"]
+	quest.544923259D3E812A.quest_desc: ["I have a \"&lKey&r\" but no lock, maybe its hidden in the wall somewhere?"]
 	quest.547288FC2B1C6DB4.quest_desc: ["Can be used to extract &lWater&r from &lWater Drops &r"]
 	quest.547BD98F63C15989.quest_desc: [""]
 	quest.54A7E67C177EA4A0.quest_desc: ["The Portal can be lit with &9&lImperium Crystal&r"]
@@ -837,9 +847,11 @@
 	quest.5A7DF1D11D52A81A.quest_desc: [
 		"Build the projector field as you normally would, then place the Controller so it touches one of the four projectors on any face."
 		""
-		"Put a Pattern Provider against any side of the Controller and drop &lMiniaturization Patterns&r into it. The Controller buffers the blocks and the catalyst as they arrive."
+		"Put a Pattern Provider against any other side of the Controller and drop &lMiniaturization Patterns&r into it. The Controller buffers the blocks and the catalyst as they arrive."
 		""
-		"It uses 7 channels by itself and returns finished items to the Provider on its own, so it doesn't need an &lImport Card&r."
+		"It takes up 7 channels by itself and returns finished items to the Provider on its own, so it doesn't need an &lImport Card&r."
+		""
+		"[\"\", {\"text\": \"For more information about the \", \"color\": \"gray\", \"italic\": true}, {\"text\": \"Miniaturization Controller\", \"color\": \"aqua\", \"bold\": true, \"underlined\": true, \"clickEvent\": {\"action\": \"open_url\", \"value\": \"docs:guideme,ae2:guide,nep:nep/compactcrafting/miniaturization-controller.md\"}, \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Open GuideMe Page\"}}, {\"text\": \" see the guide page.\", \"color\": \"gray\", \"italic\": true}]"
 	]
 	quest.5AA091C6158AFC24.quest_desc: ["Expertly destroyed "]
 	quest.5AD4EE724B332621.quest_desc: ["Can be used to make a better key"]

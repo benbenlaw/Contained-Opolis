@@ -138,89 +138,89 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:hoglin": true
-			"minecraft:vindicator": true
-			"minecraft:iron_golem": true
-			"minecraft:llama": true
-			"minecraft:pufferfish": false
-			"minecraft:zombie_villager": true
+			"minecraft:ghast": true
 			"minecraft:sniffer": true
-			"minecraft:dolphin": true
-			"minecraft:armadillo": true
-			"minecraft:chicken": true
-			"minecraft:cod": false
-			"minecraft:witch": true
-			"minecraft:zombie_horse": true
-			"minecraft:rabbit": true
-			"minecraft:bogged": true
-			"minecraft:horse": true
-			"minecraft:frog": true
-			"minecraft:tropical_fish": false
-			"minecraft:parrot": true
-			"minecraft:ocelot": true
-			"minecraft:ravager": true
+			"minecraft:magma_cube": true
+			"minecraft:skeleton_horse": true
 			"minecraft:phantom": true
-			"minecraft:turtle": true
-			"minecraft:breeze": true
-			"minecraft:wandering_trader": true
-			"minecraft:allay": true
-			"minecraft:stray": true
-			"minecraft:blaze": true
-			"minecraft:giant": true
-			"minecraft:glow_squid": true
-			"minecraft:evoker": true
-			"minecraft:cave_spider": true
+			"minecraft:drowned": true
 			"minecraft:polar_bear": true
-			"minecraft:zombified_piglin": true
-			"minecraft:trader_llama": true
-			"minecraft:tadpole": true
-			"minecraft:fox": true
-			"minecraft:enderman": true
-			"minecraft:happy_ghast": true
-			"minecraft:strider": true
+			"minecraft:frog": true
+			"minecraft:stray": true
+			"minecraft:tropical_fish": false
 			"minecraft:warden": true
-			"minecraft:mooshroom": true
+			"minecraft:endermite": true
+			"minecraft:trader_llama": true
+			"minecraft:goat": true
+			"minecraft:husk": true
+			"minecraft:piglin": true
+			"minecraft:fox": true
+			"minecraft:spider": true
+			"minecraft:wither_skeleton": true
+			"minecraft:turtle": true
+			"minecraft:hoglin": true
+			"minecraft:bogged": true
+			"minecraft:strider": true
+			"minecraft:armadillo": true
+			"minecraft:llama": true
+			"minecraft:sheep": true
+			"minecraft:guardian": true
+			"minecraft:creeper": true
+			"minecraft:zombie_villager": true
+			"minecraft:dolphin": true
+			"minecraft:villager": true
+			"minecraft:donkey": true
+			"minecraft:iron_golem": true
+			"minecraft:zombified_piglin": true
+			"minecraft:happy_ghast": true
+			"minecraft:squid": true
+			"minecraft:zombie": true
+			"minecraft:tadpole": true
+			"minecraft:zoglin": true
+			"minecraft:ocelot": true
+			"minecraft:chicken": true
+			"minecraft:slime": true
+			"minecraft:rabbit": true
+			"minecraft:skeleton": true
+			"minecraft:allay": true
+			"minecraft:cave_spider": true
+			"minecraft:axolotl": true
+			"minecraft:cow": true
 			"minecraft:wolf": true
 			"minecraft:ender_dragon": true
-			"draconicevolution:draconic_guardian": true
-			"minecraft:wither_skeleton": true
-			"minecraft:slime": true
-			"minecraft:goat": true
-			"minecraft:axolotl": true
-			"minecraft:ghast": true
+			"minecraft:witch": true
 			"minecraft:vex": true
-			"minecraft:creeper": true
-			"minecraft:piglin_brute": true
-			"minecraft:salmon": false
-			"minecraft:elder_guardian": true
+			"minecraft:zombie_horse": true
 			"minecraft:bat": true
-			"minecraft:illusioner": true
-			"minecraft:skeleton_horse": true
-			"minecraft:cow": true
-			"minecraft:drowned": true
-			"minecraft:cat": true
 			"minecraft:pig": true
-			"minecraft:magma_cube": true
+			"minecraft:cat": true
+			"minecraft:blaze": true
+			"minecraft:salmon": false
+			"minecraft:parrot": true
+			"minecraft:evoker": true
 			"minecraft:pillager": true
-			"minecraft:endermite": true
-			"minecraft:zoglin": true
-			"minecraft:shulker": true
-			"minecraft:mule": true
-			"minecraft:panda": true
-			"minecraft:zombie": true
-			"minecraft:husk": true
-			"minecraft:sheep": true
-			"minecraft:spider": true
-			"minecraft:skeleton": true
-			"minecraft:guardian": true
-			"minecraft:donkey": true
-			"minecraft:villager": true
-			"minecraft:wither": true
-			"minecraft:camel": true
-			"minecraft:squid": true
+			"minecraft:wandering_trader": true
+			"minecraft:breeze": true
+			"minecraft:pufferfish": false
+			"minecraft:ravager": true
 			"minecraft:bee": true
+			"draconicevolution:draconic_guardian": true
+			"minecraft:panda": true
+			"minecraft:elder_guardian": true
+			"minecraft:shulker": true
+			"minecraft:wither": true
+			"minecraft:illusioner": true
+			"minecraft:cod": false
+			"minecraft:mule": true
+			"minecraft:piglin_brute": true
+			"minecraft:mooshroom": true
+			"minecraft:glow_squid": true
+			"minecraft:horse": true
+			"minecraft:vindicator": true
+			"minecraft:camel": true
 			"minecraft:silverfish": true
-			"minecraft:piglin": true
+			"minecraft:enderman": true
+			"minecraft:giant": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)

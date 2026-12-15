@@ -16,3 +16,6 @@
 	y = 0
 	#Z coordinate of block to fix (default = 0)
 	z = 0
+	#Force a datapack reload the first time a newly created world is joined, default = false
+	#Disable this if the reload on first join causes issues
+	"Reload Packs On New World" = false

@@ -474,7 +474,7 @@
 				}
 				{
 					id: "2932779D91692439"
-					item: { count: 1, id: "nep:hub_linker" }
+					item: { count: 1, id: "nep:linker" }
 					type: "item"
 				}
 			]

@@ -9,12 +9,13 @@ Contained
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Contained Opolis 6.9 or when it happens
+# Contained Opolis 6.9
 
 ### Maintainer: Szszabi
 
 ### Changes
 - Removed Oritech from the FTB Ultimine Blacklist because FTB Ultimine fixed the bug where drops would be voided server-wide until a restart
+- Added a few GuideME page references to the quests
 
 # Contained Opolis 6.8
 
